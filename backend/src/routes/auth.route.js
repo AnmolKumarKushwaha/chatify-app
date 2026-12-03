@@ -14,6 +14,9 @@ router.post("/logout", logout);
 
 router.put("/update-profile", protectRoute, updateProfile);
 
-router.get("/check", protectRoute, (req, res) => res.status(200).json(req.user));
+router.get("/check", protectRoute, (req, res) => {
+    const { _id, fullName, email, profilepic: profilePic } = req.user;
+    res.status(200).json({ _id, fullName, email, profilePic });
+});
 
 export default router;

@@ -52,7 +52,7 @@ export const signup = async (req, res) => {
                 _id:newUser._id, 
                 fullName: newUser.fullName,
                 email: newUser.email,
-                profilepic: newUser.profilepic,
+                profilePic: newUser.profilepic,
             });
 
             // send a welcome email here
@@ -94,7 +94,7 @@ export const login = async (req, res) => {
       _id: user._id,
       fullName: user.fullName,
       email: user.email,
-      profilePic: user.profilePic,
+      profilePic: user.profilepic,
     });
   } catch (error) {
     console.error("Error in login controller:", error);
@@ -119,7 +119,7 @@ export const updateProfile = async (req, res) => {
 
         const updatedUser = await User.findByIdAndUpdate(
             userId,
-            { profilePic: updateResponse.secure_url },
+            { profilepic: updateResponse.secure_url },
             { new: true }
         );
 
@@ -130,7 +130,7 @@ export const updateProfile = async (req, res) => {
             _id: updatedUser._id,
             fullName: updatedUser.fullName, 
             email: updatedUser.email,
-            profilePic: updatedUser.profilePic,
+            profilePic: updatedUser.profilepic,
         });
     } catch (error) {
         console.error("Error updating profile:", error);
