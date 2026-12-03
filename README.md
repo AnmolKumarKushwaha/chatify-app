@@ -67,6 +67,16 @@ npm install
 npm run dev
 ```
 
+
+## 💻 Run the Both together
+
+```bash
+cd Chatify-App
+npm run build
+npm run start
+```
+
+
         # FOR DETAILED EXPLANATION 
 
 

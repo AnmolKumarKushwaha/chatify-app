@@ -119,7 +119,7 @@ export const updateProfile = async (req, res) => {
 
         const updatedUser = await User.findByIdAndUpdate(
             userId,
-            { profilePic },
+            { profilePic: updateResponse.secure_url },
             { new: true }
         );
 
